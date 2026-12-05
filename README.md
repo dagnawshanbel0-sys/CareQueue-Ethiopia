@@ -37,3 +37,17 @@ The starter app creates the demo admin only on first database initialization. Ch
 
 ## Educational-use and privacy notice
 This is an educational starter application, not a production-ready medical records system. Do not enter real patient information. Before real deployment, add CSRF protection, account administration, audit logs, backups, HTTPS, secure secret management, rate limiting, privacy controls and a reviewed data-protection policy. Do not store diagnoses or clinical notes in this starter project.
+
+## Project Objectives
+
+- Reduce manual patient registration.
+- Improve appointment scheduling.
+- Organize patient waiting queues.
+- Help clinic administrators monitor daily activities.
+
+## Future Improvements
+
+- SMS appointment notifications.
+- Doctor availability calendar.
+- Advanced analytics.
+- Online patient appointment requests.
